@@ -206,7 +206,7 @@ transition-duration: 0.2s;
   height: fit-content;
   max-height: 400px; /* o el valor que prefieras */
   overflow-y: auto;
-  padding-right: 25px; /* opcional, evita que el scroll tape el texto */
+  padding-right: 20px; /* opcional, evita que el scroll tape el texto */
 }
 
 #dynamic-text::-webkit-scrollbar {
@@ -251,6 +251,7 @@ transition-duration: 0.2s;
 
 /* Estilo base de cada tarjeta */
 .left-panel-carrusel .app-box {
+ 
   position: absolute;
   width: 280px; /* Ancho de cada tarjeta */
   padding: 22px 18px;
@@ -498,7 +499,8 @@ transition-duration: 0.2s;
   text-align: center;
   font-size: 0.8rem;
   opacity: 0.8;
-  margin-bottom: 0;
+  margin-bottom: 20px;
+  
 }
 
 /* Esquinas SVG decorativas */
@@ -666,7 +668,7 @@ body::before {
         color: transparent;
         height: auto;
         position: absolute;
-        top: 60%;
+        top: 58%;
         left: 44%;
       }
       
@@ -722,8 +724,9 @@ body::before {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 6px;
-  margin-top: 1px; /* Separación limpia debajo del logo */
+  padding: 8px;
+  margin-top: 4px; /* Separación limpia debajo del logo */
+  margin-right: 4px;
 }
 
 /* Datos de texto (día, fecha, hora) centrados por dentro */
@@ -756,11 +759,12 @@ body::before {
         left: -320px;          /* Oculto fuera de la pantalla por defecto */
         width: 260px;          
         max-width: 50vw;
+        max-height: 40vh;
         height: 60vh;
         border-width: 2px;    
         padding: 10px 5px 0 5px;
         box-sizing: border-box;
-        margin-top: -40px;
+        margin-top: -50px;
         
         /* Definimos que sea flex en columna vertical estricta */
         display: flex;
@@ -769,8 +773,8 @@ body::before {
         
         /* Fondo translúcido sin overlay oscuro */
         background-color: rgba(11, 15, 25, 0.85);
-        backdrop-filter: blur(1px);
-        -webkit-backdrop-filter: blur(1px);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
   
         z-index: 1000;         
         transition: left 0.3s ease-in-out;
@@ -826,6 +830,7 @@ body::before {
   perspective: 900px;
   overflow: hidden;
   padding: 14px 8px;
+  margin-top: 40px;
   
 }
 /* Tarjeta responsiva */
